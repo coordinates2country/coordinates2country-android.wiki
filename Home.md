@@ -1,0 +1,1 @@
+See https://github.com/coordinates2country/coordinates2country/wiki
